@@ -107,10 +107,9 @@ The records are saved and the program closes.
 
 ## Project files
 
-```
 hospital_patient_system/
 ├── hospital_patient_system.py   # main program
 ├── patients.csv                 # saved patient records
 ├── screenshots/                 # output screenshots
 └── README.md                    # project documentation
-```
+
